@@ -13,4 +13,10 @@ I got this logo from [Wikipedia](https://en.wikipedia.org). The image can be fou
 ***
 ## Accessibility Logo
 I also got this log from [Wikipedia](https://en.wikipedia.org). The original, unedited image was can be found [here](https://commons.wikimedia.org/wiki/File:Wheelchair_symbol.svg). This image is in the public domain since it comes from the Manual on Uniform Traffic Control Devices. Information about this image can be found the image location.
+***
+## Speedometer Logo
+I got this image from [vecteezy](https://www.vecteezy.com). This site is a resource sharing site for images and other digital content. The original file can be found [here](https://www.vecteezy.com/vector-art/69689-speedometer-icon). The terms of use for vecteezy can be found [here](https://www.vecteezy.com/terms)
+***
+## Lightning Bolt
+This image was obtained from [pixabay](https://pixabay.com/en). This image is released under [Creative Commons Zero](https://creativecommons.org/publicdomain/zero/1.0/deed.en), which means it is in the public domain. The original image is [here](https://pixabay.com/en/flash-icon-electricity-danger-1295307/)
  
