@@ -7,3 +7,10 @@ I found this image on [Pexels](https://www.pexels.com). The original of this ima
 ***
 ## Github Logo
 This is the official GitHub logo. It is free to use when referencing projects that use GitHub. The logo and brief terms of use can be found [here](https://github.com/logos). 
+***
+## Firebase Logo
+I got this logo from [Wikipedia](https://en.wikipedia.org). The image can be found [here](https://en.wikipedia.org/wiki/Firebase#/media/File:Firebase_logo1.png). It is by an unknown author, and it is mentioned that since this image contains only simple words and geometric shapes, it cannot be protected by copyright and is in the public domain. The info about licensing can be found [here](https://commons.wikimedia.org/wiki/File:Firebase_logo1.png)
+***
+## Accessibility Logo
+I also got this log from [Wikipedia](https://en.wikipedia.org). The original, unedited image was can be found [here](https://commons.wikimedia.org/wiki/File:Wheelchair_symbol.svg). This image is in the public domain since it comes from the Manual on Uniform Traffic Control Devices. Information about this image can be found the image location.
+ 
