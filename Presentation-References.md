@@ -30,4 +30,7 @@ This is the logo for the [Webpack Module Bundler](https://webpack.github.io/). I
 ***
 ## Bootstrap Logo
 This is the logo for the popular frontend CSS framework, [Twitter Bootstrap](https://getbootstrap.com). I obtained this image from [Wikimedia](https://commons.wikimedia.org). The original can be found [here](https://commons.wikimedia.org/wiki/Category:Bootstrap_(framework)#/media/File:Boostrap_logo.svg). This image is in the public domain and is not subject to copyright.
+***
+## Wikipedia Logo
+This is the logo for the very large online encyclopedia. I obtained this logo from [Wikimedia](https://commons.wikimedia.org). The original can be found [here](https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg). This image is released under [Creative Commons Share Alike 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode, but becuase it is Wikipedias offical logo, it is subject to their [trademark policy](https://wikimediafoundation.org/wiki/Trademark_policy). The original of this image was created by the wikipedia user, [Nohat](https://en.wikipedia.org/wiki/User:Nohat).
  
