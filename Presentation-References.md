@@ -33,4 +33,23 @@ This is the logo for the popular frontend CSS framework, [Twitter Bootstrap](htt
 ***
 ## Wikipedia Logo
 This is the logo for the very large online encyclopedia. I obtained this logo from [Wikimedia](https://commons.wikimedia.org). The original can be found [here](https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg). This image is released under [Creative Commons Share Alike 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode, but becuase it is Wikipedias offical logo, it is subject to their [trademark policy](https://wikimediafoundation.org/wiki/Trademark_policy). The original of this image was created by the wikipedia user, [Nohat](https://en.wikipedia.org/wiki/User:Nohat).
+***
+## Tim Berners Lee Image.
+I got this image of Sir Tim Berners-Lee from [Wikimedia](https://commons.wikimedia.org). This image is released under[Creative Commons Attribution 2.0 Generic Licence](https://creativecommons.org/licenses/by/2.0/legalcode). The original of this image can be found [here](https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee_April_2009.jpg). This image was originally shared by [Enrique Dans](https://www.flickr.com/people/16189770@N00?rb=1).
+***
+## Fonts
+Any non standard fonts used come from [Google Fonts](https://fonts.google.com) and are released under the [Open Font Licence](http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL_web)
+### Merriweather
+This font is created by [Eben Sorkin](https://ebensorkin.wordpress.com/). The font itself can be found [here](https://fonts.google.com/specimen/Merriweather)
+### Questrial
+This font is created by Joe Prince and can be found [here](https://fonts.google.com/specimen/Questrial)
+### Rubik
+This font is created by [Hubert & Fischer](http://hubertfischer.com/), [Meir Sadan](http://meirsadan.com/) and Cyreal. The font itself can be found [here](https://fonts.google.com/specimen/Rubik)
+### Crete Round
+This font is created by [Type-Together](http://www.type-together.com/). The font can be found [here](https://fonts.google.com/specimen/Crete+Round)
+### Open Sans
+This font was developed by [Steve Matteson](https://twitter.com/@SteveMatteson1) and can be found [here](https://fonts.google.com/specimen/Open+Sans)
+### PT Serif
+This font was designed by [Para-Type](https://www.paratype.com/) and can be found [here](https://fonts.google.com/specimen/PT+Serif)
+
  
